@@ -1,0 +1,6 @@
+{
+  "name": "The Last Frontier (1926) — Iron Ridge",
+  "description": "An independent 3D American Western mountain frontier region built for The Last Frontier (1926), featuring towering granite peaks, dense pine forests, Silverwater River, mining camps, logging mills, winding mountain roads, and seven connected geographical areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
